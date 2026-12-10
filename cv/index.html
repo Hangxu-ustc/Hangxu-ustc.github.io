@@ -36,6 +36,21 @@
   }
   /* 项目分组标题：清晰可读的科大蓝小节标签 */
   .category{color:#004098 !important;opacity:1 !important;font-size:1.15rem !important;letter-spacing:.16em}
+  /* 社交图标：统一尺寸 + 科大蓝 */
+  .contact-icons{display:flex;justify-content:center;align-items:center;gap:1.15rem}
+  .contact-icons a{color:#004098 !important}
+  .contact-icons a:hover{color:#002f73 !important}
+  .contact-icons i{font-size:1.45rem !important}
+  /* 项目卡片：衬线标题 + 悬停反馈 */
+  .card-title{font-family:"Noto Serif SC","Songti SC","STSong",Georgia,serif !important}
+  .projects .card.hoverable{transition:transform .18s ease, box-shadow .18s ease}
+  .projects .card.hoverable:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,64,152,.14)}
+  /* 自定义滚动条：科大蓝 */
+  html{scrollbar-color:#004098 #f0efe9;scrollbar-width:thin}
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-track{background:#f0efe9}
+  ::-webkit-scrollbar-thumb{background:#004098;border-radius:6px;border:2px solid #f0efe9}
+  ::-webkit-scrollbar-thumb:hover{background:#002f73}
 </style> <script>
 (function () {
   function calcSwitch() {
@@ -67,6 +82,10 @@
       });
       var h = document.querySelector('h1');
       if (h && h.textContent.trim() === '徐航') { h.textContent = 'Xu Hang'; }
+    } else {
+      Array.prototype.forEach.call(document.querySelectorAll('h2'), function (hh) {
+        if ((hh.textContent || '').trim() === 'news') { hh.textContent = '动态'; }
+      });
     }
     if (document.getElementById('lang-switch')) { return; }
     var t2 = calcSwitch();
