@@ -4,7 +4,7 @@ cv:
   email: xu_hang@mail.ustc.edu.cn
   location: 安徽 · 合肥
   image: ""
-  summary: 中国科学技术大学信息科学技术学院硕士在读，本科毕业于合肥工业大学电子信息工程专业。研究兴趣为计算机视觉、图像分割与神经图像压缩，兼具嵌入式系统开发经验。
+  summary: 中国科学技术大学信息科学技术学院电子工程与信息科学系硕士在读，本科毕业于合肥工业大学计算机与信息学院电子信息工程专业。研究兴趣为计算机视觉、图像分割与神经图像压缩，兼具嵌入式系统开发经验。
 
   social_networks:
     - network: GitHub
@@ -20,7 +20,7 @@ cv:
         start_date: 2026
         end_date: 至今
         highlights:
-          - 信息科学技术学院，研究方向为图像分割与目标检测。
+          - 信息科学技术学院 · 电子工程与信息科学系，研究方向为图像分割与目标检测。
 
       - institution: 合肥工业大学
         location: 合肥
@@ -32,6 +32,7 @@ cv:
         score: GPA 3.39 · 排名 53/149
         courses: 通信原理、C++、模拟电子线路、数字电子线路
         highlights:
+          - 计算机与信息学院，学士学位。
           - 校三等奖学金；CET-4 467 / CET-6 456。
 
     Experience:

@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /en/
-subtitle: M.Sc. Student · School of Information Science and Technology · USTC
+subtitle: Master's student · School of Information Science and Technology · USTC
 nav: false
 
 profile:
@@ -40,40 +40,29 @@ latest_posts:
   .info-grid{grid-template-columns:1fr;gap:.1rem}
   .info-grid dt{margin-top:.6rem}
 }
+/* Education: level | school · college · department · major | years, uniform size */
+.info-grid dd.edu{display:grid;gap:.6rem}
+.edu-row{display:grid;grid-template-columns:max-content 1fr max-content;column-gap:.9rem;align-items:baseline}
+.edu-level{font-weight:600}
+.edu-main{min-width:0}
+.edu-time{white-space:nowrap;color:var(--global-text-color-light)}
+/* Emblem: inline with the school name, white disc so it stays legible in dark mode */
+.edu-school{white-space:nowrap}
+.edu-logo{height:1.6rem;width:auto;margin-right:.4rem;border-radius:50%;background:#fff;vertical-align:-.35rem}
+@media (max-width:576px){
+  .edu-row{grid-template-columns:max-content 1fr;column-gap:.6rem}
+  .edu-time{grid-column:2}
+}
 /* Section headings */
 .post h2{margin-top:2.2rem;margin-bottom:.8rem}
-/* Project cards */
-.home-projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.6rem}
-.home-project{display:block;padding:1rem 1.1rem;border:1px solid var(--global-divider-color);border-radius:10px;background:var(--global-card-bg-color);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
-.home-project:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,64,152,.14);border-color:#004098}
-.home-project .hp-title{font-family:"Noto Serif SC","Songti SC","STSong",Georgia,serif;font-weight:600;font-size:1.02rem;margin-bottom:.35rem;color:var(--global-text-color)}
-.home-project .hp-desc{font-size:.85rem;line-height:1.55;color:var(--global-text-color-light)}
-.home-project .hp-tag{display:inline-block;margin-top:.55rem;font-size:.75rem;letter-spacing:.08em;color:#004098}
-@media (max-width:768px){.home-projects{grid-template-columns:1fr}}
 </style>
 
 <dl class="info-grid">
 <dt>Research</dt><dd>Computer Vision · Image Segmentation · Object Detection · Neural Image Compression · Embedded Vision</dd>
-<dt>Education</dt><dd>B.Eng. in Electronic Information Engineering, Hefei University of Technology (2022–2026)<br>M.Sc., School of Information Science and Technology, USTC (2026– )</dd>
+<dt>Education</dt><dd class="edu">
+<div class="edu-row"><span class="edu-level">Undergraduate</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/hfut_emblem.jpg" alt="">HFUT ·</span> School of Computer Science and Information Engineering · Electronic Information Engineering</span><span class="edu-time">2022–2026 · Bachelor's degree</span></div>
+<div class="edu-row"><span class="edu-level">Graduate</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/ustc_emblem.png" alt="">USTC ·</span> School of Information Science and Technology · Department of Electronic Engineering and Information Science · Electronic Information</span><span class="edu-time">2026–present</span></div>
+</dd>
 <dt>Location</dt><dd>Hefei, Anhui, China</dd>
 <dt>Contact</dt><dd><a href="mailto:xu_hang@mail.ustc.edu.cn">xu_hang@mail.ustc.edu.cn</a> ｜ <a href="https://github.com/Hangxu-ustc">GitHub</a> ｜ <a href="/en/cv/">CV</a></dd>
 </dl>
-
-<h2>Projects</h2>
-<div class="home-projects">
-<a class="home-project" href="/en/projects/1_project/">
-<div class="hp-title">SAM Cross-Domain Survey</div>
-<div class="hp-desc">IEEE survey · 130 references</div>
-<div class="hp-tag">Research</div>
-</a>
-<a class="home-project" href="/en/projects/2_project/">
-<div class="hp-title">IoT Smart Parking System</div>
-<div class="hp-desc">Pi 5 + ESP32 · YOLOv8 + CRNN</div>
-<div class="hp-tag">Research</div>
-</a>
-<a class="home-project" href="/en/projects/3_project/">
-<div class="hp-title">Smart Mirror System</div>
-<div class="hp-desc">ican 2nd prize · STM32F103ZET6</div>
-<div class="hp-tag">Engineering</div>
-</a>
-</div>
