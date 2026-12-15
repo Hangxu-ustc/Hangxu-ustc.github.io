@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-05-10 09:00:00+0800
+date: 2026-11-02 09:00:00+0800
 inline: true
 related_posts: false
 ---
 
-完成《Segment Anything 跨域迁移综述》：17 页 IEEE 双栏，130 篇参考文献，9 图 6 表。
+专业英语课程完成《Segment Anything 跨域迁移综述》：梳理 SAM 及其后继模型在遥感、医学影像、工业检测、自动驾驶等领域的零样本表现与适配方法（小组合作）。

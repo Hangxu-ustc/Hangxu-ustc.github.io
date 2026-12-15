@@ -23,10 +23,10 @@ None yet.
 | 2023 | Eco-Environment Protection Competition, preliminary | Provincial First Prize | China Ecological Association |
 | 2023 | Provincial Innovation & Entrepreneurship Training Program | Provincial | Project funded; participant |
 | 2023 | Internet+ Innovation & Entrepreneurship Competition | University Silver ×2 | 1 as lead, 1 as member |
-| 2023 | Third-class Scholarship | University | HFUT |
 | 2023 | "Moonlit Journey" Photo Contest | College Second Prize | School of Materials Science |
 | 2023 | National College English Translation Contest | Provincial Second Prize | Group C |
 | 2023 | Economics Skills Competition | University Merit | |
+| 2023 | Third-class Scholarship | University | HFUT |
 | 2024 | Lantern Festival Design Competition | University Third Prize | |
 | 2024 | Provincial I&E Training Program — completion | Provincial "Good" | In charge of electronic control |
 | 2024 | Horizon Cup Intelligent Car Competition (camera group) | University Third Prize | 2nd in team |
