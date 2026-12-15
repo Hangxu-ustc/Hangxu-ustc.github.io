@@ -49,6 +49,8 @@ latest_posts:
 /* Emblem: inline with the school name, white disc so it stays legible in dark mode */
 .edu-school{white-space:nowrap}
 .edu-logo{height:1.6rem;width:auto;margin-right:.4rem;border-radius:50%;background:#fff;vertical-align:-.35rem}
+/* Contact: one email per line, GitHub and CV share a line */
+.contact{display:grid;gap:.25rem}
 @media (max-width:576px){
   .edu-row{grid-template-columns:max-content 1fr;column-gap:.6rem}
   .edu-time{grid-column:2}
@@ -60,9 +62,13 @@ latest_posts:
 <dl class="info-grid">
 <dt>Research</dt><dd>Computer Vision · Image Segmentation · Object Detection · Neural Image Compression · Embedded Vision</dd>
 <dt>Education</dt><dd class="edu">
-<div class="edu-row"><span class="edu-level">Undergraduate</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/hfut_emblem.jpg" alt="">HFUT ·</span> School of Computer Science and Information Engineering · Electronic Information Engineering</span><span class="edu-time">2022–2026 · Bachelor's degree</span></div>
-<div class="edu-row"><span class="edu-level">Graduate</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/ustc_emblem.png" alt="">USTC ·</span> School of Information Science and Technology · Department of Electronic Engineering and Information Science · Electronic Information</span><span class="edu-time">2026–present</span></div>
+<div class="edu-row"><span class="edu-level">Undergraduate</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/hfut_emblem.jpg" alt="">HFUT ·</span> <strong>School of Computer Science and Information Engineering</strong>&nbsp;· Electronic Information Engineering</span><span class="edu-time">2022–2026 · Bachelor's degree</span></div>
+<div class="edu-row"><span class="edu-level">Graduate</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/ustc_emblem.png" alt="">USTC ·</span> <strong>School of Information Science and Technology</strong>&nbsp;· <strong>Department of Electronic Engineering and Information Science</strong>&nbsp;· Electronic Information</span><span class="edu-time">2026–present</span></div>
 </dd>
 <dt>Location</dt><dd>Hefei, Anhui, China</dd>
-<dt>Contact</dt><dd><a href="mailto:xu_hang@mail.ustc.edu.cn">xu_hang@mail.ustc.edu.cn</a> ｜ <a href="https://github.com/Hangxu-ustc">GitHub</a> ｜ <a href="/en/cv/">CV</a></dd>
+<dt>Contact</dt><dd class="contact">
+<div><a href="mailto:xu_hang@mail.ustc.edu.cn">xu_hang@mail.ustc.edu.cn</a></div>
+<div><a href="mailto:xuhang6644@163.com">xuhang6644@163.com</a></div>
+<div><a href="https://github.com/Hangxu-ustc">GitHub</a> ｜ <a href="/en/cv/">CV</a></div>
+</dd>
 </dl>

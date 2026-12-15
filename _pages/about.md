@@ -49,7 +49,11 @@ latest_posts:
 .edu-time{white-space:nowrap;color:var(--global-text-color-light)}
 /* 校徽：与校名同行，白色圆底以适配深色模式 */
 .edu-school{white-space:nowrap}
+/* 学院/系与分隔点绑定，避免移动端行首出现「·」 */
+.edu-unit{white-space:nowrap}
 .edu-logo{height:1.6rem;width:auto;margin-right:.4rem;border-radius:50%;background:#fff;vertical-align:-.35rem}
+/* 联系方式：邮箱逐行，GitHub 与简历合并一行 */
+.contact{display:grid;gap:.25rem}
 @media (max-width:576px){
   .edu-row{grid-template-columns:max-content 1fr;column-gap:.6rem}
   .edu-time{grid-column:2}
@@ -66,9 +70,13 @@ latest_posts:
 <dl class="info-grid">
 <dt>研究方向</dt><dd>计算机视觉 · 图像分割 · 目标检测 · 神经图像压缩 · 嵌入式视觉</dd>
 <dt>教育背景</dt><dd class="edu">
-<div class="edu-row"><span class="edu-level">本科</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/hfut_emblem.jpg" alt="">合肥工业大学 ·</span> 计算机与信息学院 · 电子信息工程</span><span class="edu-time">2022–2026 · 学士学位</span></div>
-<div class="edu-row"><span class="edu-level">研究生</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/ustc_emblem.png" alt="">中国科学技术大学 ·</span> 信息科学技术学院 · 电子工程与信息科学系 · 电子信息</span><span class="edu-time">2026-今</span></div>
+<div class="edu-row"><span class="edu-level">本科</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/hfut_emblem.jpg" alt="">合肥工业大学 ·</span> <span class="edu-unit"><strong>计算机与信息学院</strong> ·</span> <span class="edu-unit">电子信息工程</span></span><span class="edu-time">2022–2026 · 学士学位</span></div>
+<div class="edu-row"><span class="edu-level">研究生</span><span class="edu-main"><span class="edu-school"><img class="edu-logo" src="/assets/img/ustc_emblem.png" alt="">中国科学技术大学 ·</span> <span class="edu-unit"><strong>信息科学技术学院</strong> ·</span> <span class="edu-unit"><strong>电子工程与信息科学系</strong> ·</span> <span class="edu-unit">电子信息</span></span><span class="edu-time">2026-今</span></div>
 </dd>
 <dt>所在地</dt><dd>安徽 · 合肥</dd>
-<dt>联系方式</dt><dd><a href="mailto:xu_hang@mail.ustc.edu.cn">xu_hang@mail.ustc.edu.cn</a> ｜ <a href="https://github.com/Hangxu-ustc">GitHub</a> ｜ <a href="/cv/">简历</a></dd>
+<dt>联系方式</dt><dd class="contact">
+<div><a href="mailto:xu_hang@mail.ustc.edu.cn">xu_hang@mail.ustc.edu.cn</a></div>
+<div><a href="mailto:xuhang6644@163.com">xuhang6644@163.com</a></div>
+<div><a href="https://github.com/Hangxu-ustc">GitHub</a> ｜ <a href="/cv/">简历</a></div>
+</dd>
 </dl>
